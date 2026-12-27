@@ -1,0 +1,10 @@
+{
+ "_about": "One channel. Copy this file, name it for your channel and fill in channel_url. This file is the only place your channel's address lives; keep your own copy out of any public fork.",
+ "channel_name": "Your Channel",
+ "channel_url": "",
+ "niche_key": "news_explained",
+ "formats": [
+  "long",
+  "short"
+ ]
+}

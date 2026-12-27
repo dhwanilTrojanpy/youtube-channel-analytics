@@ -1,0 +1,6 @@
+{
+ "_about": "The first name in 'channels' is the default channel; its file in config/channels/ holds its address and niche.",
+ "channels": [
+  "your-channel"
+ ]
+}

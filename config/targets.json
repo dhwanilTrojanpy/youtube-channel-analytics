@@ -1,0 +1,26 @@
+{
+ "_about": "Where a finding should change something. Each aspect points at the repo and rule file that owns it. 'path' is a local clone next to this repo; the improve step edits there on a branch and pushes only after the owner approves.",
+ "repos": {
+  "long": {"path": "../youtube-long-form-automation", "check": "python pipeline.py list && python -m py_compile tools/*.py"},
+  "short": {"path": "../youtube-shorts-automation", "check": "python pipeline.py list && python -m py_compile tools/*.py"}
+ },
+ "aspects": {
+  "long": {
+   "title_aspect": "docs/rules/03_TITLE_AND_THUMBNAIL.md",
+   "thumbnail": "docs/rules/03_TITLE_AND_THUMBNAIL.md",
+   "script": "docs/rules/02_STORYTELLING.md",
+   "packaging": "docs/rules/08_DESCRIPTION_AND_METADATA.md",
+   "deep": "docs/rules/06_MUSIC_AND_SOUND.md",
+   "topic": "docs/rules/01_RESEARCH.md"
+  },
+  "short": {
+   "title_aspect": "docs/rules/04_STORY_METHOD.md",
+   "thumbnail": "docs/rules/04_STORY_METHOD.md",
+   "script": "docs/rules/04_STORY_METHOD.md",
+   "packaging": "config/shorts.json",
+   "deep": "docs/rules/04_STORY_METHOD.md",
+   "topic": "docs/rules/04_STORY_METHOD.md"
+  }
+ },
+ "evidence": {"own_videos_min": 8, "bench_videos_min": 12, "confirm_runs": 2, "_note": "Below these counts a finding is written down as 'too few to act on' and no proposal is made. A proposal needs the same gap in this many runs in a row."}
+}
