@@ -15,6 +15,7 @@ you only by email, and decides only by email.
 6. `.venv/bin/python tools/proposals.py due`: measure what is due.
 
 ## Limits
+- **Calendar.** After a change is pushed: `.venv/bin/python tools/calendar_sync.py event info "rule change pushed: <proposal id>" --desc "<repo and commit>"`. After the weekly review: `event info "review written" --desc "<top finding>"`. If no calendar is set up the command says so; carry on.
 - Never commit to a main branch or push without an `approved` record for that exact proposal.
 - Never print, copy or email anything from `.env` or `secrets/`.
 - Never get around a bot check, a rate limit or a sign-in page. A partial run is fine; say what was not read.
