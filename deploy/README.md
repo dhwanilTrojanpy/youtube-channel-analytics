@@ -82,3 +82,7 @@ deploy/run_job.sh demo -- bash -c 'echo hello; exit 3'      # should email "[ALE
 - **Reading public pages from a server** meets bot checks more often than from a home connection. The tools stop
   there; they never get around one. Expect partial runs.
 - Real email and a real cron run have not been tested for this repo yet.
+
+## Your own timetable
+
+Copy `deploy/crontab.example` to `deploy/crontab.local` and change the times and jobs; `deploy/install_cron.sh` installs the local file when it exists. Git ignores it, and `deploy/*.local.md` too, which is the place for your own standing instructions to the scheduled runs (`deploy/run_agent.sh "read deploy/WEEK_PLAN.local.md, job <name>"`). The comment line above each job becomes its description in the calendar. Set the server clock to your own time zone first: `sudo timedatectl set-timezone <Area/City>` and `sudo systemctl restart cron`.

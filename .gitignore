@@ -39,3 +39,7 @@ inbox_videos/
 
 # server job logs and locks (deploy/)
 logs/
+
+# your own timetable and run instructions on a server
+deploy/*.local
+deploy/*.local.md
