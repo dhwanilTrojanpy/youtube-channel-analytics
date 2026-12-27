@@ -1,0 +1,14 @@
+{
+  "name": "youtube-channel-analytics",
+  "description": "One plugin: the channel review and improvement loop for Claude Code.",
+  "owner": {
+    "name": "youtube-channel-analytics authors"
+  },
+  "plugins": [
+    {
+      "name": "youtube-channel-analytics",
+      "source": "./",
+      "description": "Skills for reviewing a channel and proposing rule changes. Clone the repo to get the tools they drive."
+    }
+  ]
+}

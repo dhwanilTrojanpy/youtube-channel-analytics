@@ -1,0 +1,14 @@
+{
+  "name": "youtube-channel-analytics",
+  "version": "0.1.0",
+  "description": "Review a YouTube channel with Claude Code: measure every posted video aspect by aspect, compare with the niche's winners and what is trending now, name the gaps with their evidence, and turn the ones that hold up into approved rule changes in the repos that make the videos.",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "analytics",
+    "kpi",
+    "faceless-channel",
+    "growth",
+    "agent"
+  ]
+}
