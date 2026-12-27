@@ -1,0 +1,22 @@
+# Scheduled jobs for the channel analysis. Install with:  deploy/install_cron.sh
+# Times are the server clock: set it once with  sudo timedatectl set-timezone <Your/Timezone>  (then: sudo systemctl restart cron)
+# Every job goes through run_job.sh, which emails you if it fails.
+R=__ROOT__
+
+# Read your email answers (APPROVE / CHANGES / REJECT) every 15 minutes
+*/15 * * * *  $R/deploy/run_job.sh approvals --timeout 1 -- $R/.venv/bin/python $R/deploy/approval.py poll
+
+# Your channel's public numbers and new comments, every 6 hours
+40 */6 * * *  $R/deploy/run_job.sh kpis --timeout 1 -- $R/.venv/bin/python $R/tools/channel_kpis.py --comments 30
+
+# The weekly review: niche, your videos, the gap report, the written review, proposals (Monday 05:00)
+0 5 * * 1     $R/deploy/run_job.sh review --timeout 6 -- $R/deploy/run_agent.sh "weekly review"
+
+# Daily: act on your answers and send pending proposals; YouTube policy pages; server health; reminders
+20 7 * * *    $R/deploy/run_job.sh improve --timeout 3 -- $R/deploy/run_agent.sh
+15 6 * * *    $R/deploy/run_job.sh policy --timeout 1 -- $R/.venv/bin/python $R/tools/policy_watch.py
+30 8 * * *    $R/deploy/run_job.sh health --timeout 1 -- $R/deploy/health_check.sh
+0 9 * * *     $R/deploy/run_job.sh remind --timeout 1 -- $R/.venv/bin/python $R/deploy/approval.py remind
+
+# Weekly: delete job logs older than 30 days
+0 4 * * 1     find $R/logs/cron -name '*.log' -mtime +30 -delete
