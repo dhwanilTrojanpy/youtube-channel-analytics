@@ -70,6 +70,52 @@ def gain(r, prev, now):
     return txt
 
 
+def _secs(iso):
+    """ISO 8601 length (PT1M5S) in seconds."""
+    import re
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    return sum(int(v or 0) * k for v, k in zip(m.groups(), (86400, 3600, 60, 1))) if m else 0
+
+
+def collect_api(key, today, now=None, yt=None, short_max=180):
+    """Our own channel through its saved sign-in: read-only calls (channels, playlistItems, videos). It sees private and
+    unlisted uploads too, which the public page never shows. Returns None when the channel has no sign-in saved."""
+    from research import kpis
+    if yt is None:
+        tok = ROOT / "secrets" / key / "token.json"
+        if not tok.exists():
+            return None
+        from google.oauth2.credentials import Credentials
+        from googleapiclient.discovery import build
+        yt = build("youtube", "v3", credentials=Credentials.from_authorized_user_file(str(tok)), cache_discovery=False)
+    try:
+        import api_queue; run = api_queue.run
+    except ImportError:
+        run = lambda req: req.execute()
+    stamp = (now or dt.datetime.now()).isoformat(timespec="minutes")
+    ch = (run(yt.channels().list(part="contentDetails,statistics,snippet", mine=True)).get("items") or [None])[0]
+    if not ch:
+        return []
+    subs = int(ch["statistics"].get("subscriberCount") or 0); name = ch["snippet"].get("title", "")
+    ids, page = [], None
+    while len(ids) < 100:
+        r = run(yt.playlistItems().list(part="contentDetails", playlistId=ch["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50, pageToken=page))
+        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]; page = r.get("nextPageToken")
+        if not page:
+            break
+    rows = []
+    for k in range(0, len(ids), 50):
+        for v in run(yt.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[k:k + 50]))).get("items", []):
+            st = v.get("statistics", {}); secs = _secs(v["contentDetails"].get("duration"))
+            d = {"id": v["id"], "title": v["snippet"].get("title"), "channel": name, "channel_follower_count": subs,
+                 "view_count": int(st.get("viewCount") or 0), "like_count": int(st.get("likeCount") or 0), "comment_count": int(st.get("commentCount") or 0),
+                 "duration": secs, "upload_date": (v["snippet"].get("publishedAt") or "")[:10].replace("-", "") or None}
+            r = kpis(d, today)
+            r.update(format="short" if secs <= short_max else "long", snapshot=str(today), snapshot_at=stamp, channel=key)
+            rows.append(r)
+    return rows
+
+
 def collect(key, url, today, now=None):
     from research import details, kpis, ydl
     stamp = (now or dt.datetime.now()).isoformat(timespec="minutes")
@@ -143,7 +189,15 @@ def main():
     now = dt.datetime.now(); today = now.date(); total = 0
     prev = last_seen()
     for key, url, niche in todo:
-        rows = collect(key, url, today, now)
+        rows = None
+        try:
+            rows = collect_api(key, today, now)
+            if rows is not None:
+                print(f"[{key}] read through the channel's own sign-in (read-only): {len(rows)} uploads")
+        except Exception as e:                      # a sign-in problem must not stop the public reading
+            print(f"[{key}] reading through the sign-in failed ({type(e).__name__}: {str(e)[:160]}); trying the public page")
+        if not rows:
+            rows = collect(key, url, today, now)
         if not rows:
             print(f"[{key}] no videos found (new channel or wrong URL): {url}"); continue
         save_rows(rows); total += len(rows)
