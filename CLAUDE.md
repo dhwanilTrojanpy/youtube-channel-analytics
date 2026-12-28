@@ -3,6 +3,7 @@
 This repo reviews a YouTube channel and proposes rule changes for the repos that make its videos. Read `docs/METHOD.md` first, then `docs/00_YOUTUBE_PLATFORM_RULES.md`.
 
 ## Rules that never bend
+- **Trend first:** the other two repos start every video from what is trending now (`docs/TREND_FIRST.md`). So every review gives the trend section the most room: what is rising now on Shorts in and around the niche, with examples, and one line each on how the channel could answer it this week.
 - **No finding stronger than its evidence.** Give the counts. A difference is not a cause. A score is not a forecast.
 - **The owner decides every change.** Commit to a main branch or push only with an `approved` record for that exact proposal file.
 - **Never loosen** the fairness rule, a platform rule, a fact-check gate or the owner-approval step, whatever a number says.

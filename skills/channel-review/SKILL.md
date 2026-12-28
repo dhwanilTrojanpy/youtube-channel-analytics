@@ -9,6 +9,8 @@ Run from the repo folder. `<key>` is the channel's file name in `config/channels
 
 The point is to find **differences worth testing**, not to explain success. Views depend on topic, timing and luck that no tool here sees. Say so in the report.
 
+**Trend first.** Read `docs/TREND_FIRST.md`. The review's first section is what is rising on YouTube now (Shorts first) in and around the niche, with example videos, numbers and ages, and how the channel could answer each this week. The comparison with the channel's own videos comes after it.
+
 ## Steps (in this order; each is slow on purpose)
 
 1. **Policy.** `.venv/bin/python tools/policy_watch.py`. A rule change comes before any finding.
