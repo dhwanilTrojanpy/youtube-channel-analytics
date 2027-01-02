@@ -6,6 +6,10 @@ A guess is marked as a guess.
 
 Nothing here names a video, a topic or a channel, and no raw channel numbers are given.
 
+## 2026-12-29
+
+- **A run stopped by a usage limit should wait and try again.** Changed: the runner does.
+
 ## What the sample is too small to show
 
 - Whether an opening style works. Each Short has a few hundred engaged views at most. Differences of ten points
