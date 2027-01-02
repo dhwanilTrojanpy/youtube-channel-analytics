@@ -8,6 +8,9 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## 2026-12-30
 
+- **In Shorts, the biggest loss is between second 5 and second 10.** In ten Shorts of one week, the middle one kept
+  about six in ten of its second-5 viewers at second 10. Evidence: weak (ten Shorts, small audiences). Changed: a
+  test, not a rule: put a new turn in those seconds and no background.
 - **One Short held far better than the rest:** a famous event, a plain problem stated by second 9, and the answer
   near the end. Evidence: weak. The subject alone may be the cause; one video cannot separate the two.
 - **A watch curve can start above 100 percent.** Rewatches count. Read the curve from second 5 on, and compare
