@@ -8,6 +8,8 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## 2026-12-30
 
+- **One Short held far better than the rest:** a famous event, a plain problem stated by second 9, and the answer
+  near the end. Evidence: weak. The subject alone may be the cause; one video cannot separate the two.
 - **A watch curve can start above 100 percent.** Rewatches count. Read the curve from second 5 on, and compare
   videos at the same second.
 - **The curve data arrives about two days late.** Practice: a midweek run reads only videos older than that.
