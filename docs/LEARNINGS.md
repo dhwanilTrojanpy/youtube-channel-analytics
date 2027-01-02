@@ -8,6 +8,9 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## 2027-01-02
 
+- **The steepest loss comes right after the hook, between about second 3 and second 9.** Seen in 12 of 13 Shorts from
+  an earlier week. Evidence: medium for where it happens; no outside curve to compare, so it may be normal. Changed: a
+  test, to start the next story fact by second 4.
 - **A spoken request or a pointer to another video sits on a second fall at the end.** 11 of 13 Shorts had one, and the
   middle one lost about four in ten of its remaining viewers there. Evidence: weak, since endings lose people anyway.
   Practice: end on the last fact.
