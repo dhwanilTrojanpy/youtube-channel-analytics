@@ -6,6 +6,11 @@ A guess is marked as a guess.
 
 Nothing here names a video, a topic or a channel, and no raw channel numbers are given.
 
+## 2027-01-02
+
+- **Compare like with like when ranking other people's titles.** A view floor on only one group made a title habit look
+  far stronger than it was. Practice: the same floor for both groups.
+
 ## 2026-12-30
 
 - **Judge a video by engaged views and minutes watched, not by views.** One long video had several times more views
