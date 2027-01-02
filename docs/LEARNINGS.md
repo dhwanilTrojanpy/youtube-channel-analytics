@@ -1,0 +1,11 @@
+# Lessons from the channel's numbers
+
+What the analysis runs have found so far, and how far each finding can be trusted. Newest first. Each entry says what
+was learned, the evidence, and what it changed. Most samples are small, and the entry says so when that is the case.
+A guess is marked as a guess.
+
+Nothing here names a video, a topic or a channel, and no raw channel numbers are given.
+
+## What the sample is too small to show
+
+- Anything about long videos beyond the first 30 seconds: three videos, small audiences.
