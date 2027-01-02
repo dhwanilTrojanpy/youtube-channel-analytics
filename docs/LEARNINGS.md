@@ -6,6 +6,10 @@ A guess is marked as a guess.
 
 Nothing here names a video, a topic or a channel, and no raw channel numbers are given.
 
+## 2026-12-30
+
+- **The curve data arrives about two days late.** Practice: a midweek run reads only videos older than that.
+
 ## 2026-12-29
 
 - **Record the share still watching at 30 seconds and at the end of the trailer** for every long video. Changed: both
