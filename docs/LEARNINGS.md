@@ -8,6 +8,8 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## 2026-12-29
 
+- **Record the share still watching at 30 seconds and at the end of the trailer** for every long video. Changed: both
+  are now in the KPI file, so openings can be compared across videos.
 - **A run stopped by a usage limit should wait and try again.** Changed: the runner does.
 
 ## What the sample is too small to show
