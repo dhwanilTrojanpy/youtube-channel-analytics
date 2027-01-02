@@ -8,6 +8,8 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## 2026-12-30
 
+- **Judge a video by engaged views and minutes watched, not by views.** One long video had several times more views
+  than engaged views. Evidence: strong for that video. Practice: reports use engaged views as the basis.
 - **In Shorts, the biggest loss is between second 5 and second 10.** In ten Shorts of one week, the middle one kept
   about six in ten of its second-5 viewers at second 10. Evidence: weak (ten Shorts, small audiences). Changed: a
   test, not a rule: put a new turn in those seconds and no background.
