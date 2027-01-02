@@ -14,6 +14,23 @@ you only by email, and decides only by email.
 5. If proposals are pending and not yet sent, follow `skills/improve-repos/SKILL.md` steps 1 to 7.
 6. `.venv/bin/python tools/proposals.py due`: measure what is due.
 
+## The lessons file
+**At the start of every run, read `docs/LEARNINGS.md`** and apply what it says to the step you are about to do:
+topic, script, edit plan, review, cover. It is short on purpose.
+
+**At the end**, when the run has learned something that would change how the next video is made, add it under today's
+date (newest date first), as one entry that begins `- **The lesson in one sentence.**` and then says the evidence and
+how strong it is, and what it changed. Mark a guess as a guess. A lesson that turned out wrong is struck through with
+the date and the reason, never silently deleted. Keep the file under about 120 lines: fold the oldest dates into a
+few summary lines.
+
+The file is public: no video title, topic, link, channel or person's name, no private path and no raw channel
+numbers. Add nothing on a day without a real lesson. Do not commit it yourself.
+
+A lesson may change craft: how a topic is chosen, a hook, pacing, pictures, a cover, sound. It never changes the
+owner's approval, a pass mark, a fact, rights, privacy or voice rule, a sign-in or the timetable. Those change only
+on the owner's own words.
+
 ## Limits
 - **Calendar.** After a change is pushed: `.venv/bin/python tools/calendar_sync.py event info "rule change pushed: <proposal id>" --desc "<repo and commit>"`. After the weekly review: `event info "review written" --desc "<top finding>"`. If no calendar is set up the command says so; carry on.
 - Never commit to a main branch or push without an `approved` record for that exact proposal.

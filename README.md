@@ -55,7 +55,7 @@ Three rules run through it:
 | Music and picture style | instruments, mood, shot kinds | one video at a time, `/study-video` |
 | Comments | what three or more viewers say about the same thing | public comments on your videos |
 
-Compared with three groups: **winners** (most views per subscriber in the niche), **trending** (most views a day in the last 45 days) and, for Shorts, **outliers** (3 times their channel's usual views). The method is in [docs/METHOD.md](docs/METHOD.md).
+Compared with three groups: **winners** (most views per subscriber in the niche), **trending** (most views a day in the last 45 days) and, for Shorts, **outliers** (3 times their channel's usual views). The method is in [docs/METHOD.md](docs/METHOD.md). What the runs have found so far, and what the sample is still too small to show, is in [docs/LEARNINGS.md](docs/LEARNINGS.md).
 
 ## What a gap report looks like
 
