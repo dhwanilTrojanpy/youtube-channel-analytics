@@ -8,4 +8,5 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## What the sample is too small to show
 
+- Why three Shorts posted on one day were hardly shown in the feed at all. Open question; no cause found.
 - Anything about long videos beyond the first 30 seconds: three videos, small audiences.
