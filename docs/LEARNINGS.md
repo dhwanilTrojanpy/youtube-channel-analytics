@@ -8,6 +8,9 @@ Nothing here names a video, a topic or a channel, and no raw channel numbers are
 
 ## 2027-01-02
 
+- **A spoken request or a pointer to another video sits on a second fall at the end.** 11 of 13 Shorts had one, and the
+  middle one lost about four in ten of its remaining viewers there. Evidence: weak, since endings lose people anyway.
+  Practice: end on the last fact.
 - **Compare like with like when ranking other people's titles.** A view floor on only one group made a title habit look
   far stronger than it was. Practice: the same floor for both groups.
 
